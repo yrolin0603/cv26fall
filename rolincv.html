@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>严若霖 - 用户研究简历</title>
+<!--
+  ============================================================
+  📝 编辑说明（Editing Guide）
+  ============================================================
+  1. 直接修改下方 <body> 中的文字内容即可更新简历。
+  2. 每段实习 / 教育经历都是一个 <section class="entry">，
+     复制整块即可新增一段经历。
+  3. 每条工作要点都是一个 <li><strong>标题：</strong>内容</li>，
+     直接改文字即可。
+  4. 顶部联系方式在 <header> 中的 .contact 部分修改。
+  5. 用浏览器打开可预览；Ctrl/Cmd + P 可打印为 PDF。
+  6. 页面顶部有"🖊 开启在线编辑"按钮，可在浏览器里直接改文字，
+     改完再复制回 HTML 即可（浏览器编辑不会自动保存到文件）。
+  ============================================================
+-->
+<style>
+  :root {
+    --primary: #1a4d7a;
+    --accent: #d97706;
+    --text: #222;
+    --muted: #666;
+    --line: #d9d9d9;
+    --bg: #fafaf7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    max-width: 860px;
+    margin: 24px auto;
+    padding: 40px 48px;
+    background: #fff;
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 14px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+  }
+  header {
+    text-align: center;
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+  }
+  header h1 {
+    margin: 0 0 6px;
+    font-size: 28px;
+    letter-spacing: 4px;
+    color: var(--primary);
+  }
+  .contact {
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .contact span { margin: 0 8px; }
+  h2.section-title {
+    color: var(--primary);
+    font-size: 16px;
+    border-left: 4px solid var(--primary);
+    padding-left: 10px;
+    margin: 22px 0 12px;
+    letter-spacing: 1px;
+  }
+  .intro {
+    background: var(--bg);
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 13.5px;
+  }
+  .entry { margin-bottom: 16px; }
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    border-bottom: 1px dashed var(--line);
+    padding-bottom: 4px;
+    margin-bottom: 6px;
+  }
+  .entry-title {
+    font-weight: 600;
+    font-size: 14.5px;
+  }
+  .entry-org {
+    color: var(--primary);
+    font-weight: 500;
+    margin-left: 6px;
+  }
+  .entry-date {
+    color: var(--muted);
+    font-size: 12.5px;
+  }
+  ul { margin: 4px 0 0; padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  li strong { color: var(--accent); }
+  .skills p { margin: 4px 0; }
+  .skills strong { color: var(--primary); }
+
+  /* Edit mode toolbar */
+  .toolbar {
+    max-width: 860px;
+    margin: 0 auto 8px;
+    text-align: right;
+  }
+  .toolbar button {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  .toolbar button:hover { background: #2a6a9e; }
+  body.editing { outline: 2px dashed var(--accent); }
+
+  @media print {
+    body { box-shadow: none; margin: 0; padding: 20px; }
+    .toolbar { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button onclick="toggleEdit()">🖊 开启/关闭在线编辑</button>
+</div>
+
+<header>
+  <h1>严 若 霖</h1>
+  <div class="contact">
+    <span>📱 手机：请在此处填写</span>
+    <span>✉️ 邮箱：请在此处填写</span>
+  </div>
+</header>
+
+<!-- ============== 个人介绍 ============== -->
+<h2 class="section-title">个人介绍</h2>
+<p class="intro">
+  九本港硕，多段用研甲乙方经历 + 1 段产品营销经历，熟悉消费电子类用研工作，具备较强的调研能力、沟通能力。
+</p>
+
+<!-- ============== 实习经历 ============== -->
+<h2 class="section-title">实习经历</h2>
+
+<section class="entry">
+  <div class="entry-header">
+    <div><span class="entry-title">产品营销实习生</span><span class="entry-org">影石创新 Insta360</span></div>
+    <div class="entry-date">2025.10 – 2026.03</div>
+  </div>
+  <ul>
+    <li><strong>新品物料输出：</strong>构建 S 级新品核心卖点框架，完成技术参数的用户向转译与优先级排序；统筹各团队准时完成宣传片、官网页等核心物料的高质量交付；搭建新品物料系统，维护参数表与卖点合集表单，保障上市前物料高质量闭环与传播口径统一。</li>
+    <li><strong>新品营销策划：</strong>制定新品上市三阶段预热及 IMC 计划，统筹上市前节奏规划、目标人群拆解与内容矩阵设计，构建结构化曝光路径；协调三星、苹果等品牌资源完成联合宣发与展陈合作，撬动跨品牌曝光资源；预热阶段累计线上曝光达 300W+，较常规新品发布周期提升 40%+。</li>
+    <li><strong>亚马逊运营优化：</strong>主导搭建品牌页会议线产品一级入口，完善会议全系列产品亚马逊落地页信息架构；优化 Mic Air 产品 A+ 页面内容与卖点呈现逻辑，结合大促节奏与广告投放进行页面升级测试，落地页在近 10 天活动周期内实现页面访问量提升 116%、订单转化提升 46%、用户平均停留时长提升 11 秒。</li>
+  </ul>
+</section>
+
+<section class="entry">
+  <div class="entry-header">
+    <div><span class="entry-title">用户研究实习生</span><span class="entry-org">影石创新 Insta360</span></div>
+    <div class="entry-date">2025.07 – 2025.10</div>
+  </div>
+  <ul>
+    <li><strong>产品后测：</strong>主导 Webcam 与麦克风两款新品的上市后测，通过定性+定量方法，总回收 300+ 问卷并访谈 10+ 用户，梳理用户购买旅程与实际场景工作流，总计输出 30+ 条业务优化建议，采纳率超 50%，为下代产品功能迭代提供决策支持。</li>
+    <li><strong>需求验证：</strong>在业务计划扩大 AI 录音功能受众的背景下，主导 AI 功能跨产品迁移的可行性调研；筛选会议高频的 Webcam 用户进行深访，梳理信息记录的真实工作流，判断其对云存、AI 纪要等附加功能的真实需求；识别出需求不普遍存在但用户付费意愿高的真实用户情况，为后续产品功能迭代、卖点优先级排序提供支持。</li>
+    <li><strong>市场分析：</strong>主导公司进军无线麦克风品类前的战略研究，整合情报通、卖家精灵等电商数据推算近 3 年市场格局，搭建品类市占率 Tableau 看板，为后续制定年度新品销量目标提供数据支持；同时系统梳理麦克风技术原理、品类结构、用户画像、核心场景等内容，形成内部知识文档，为内部同事培训提供了依据。</li>
+  </ul>
+</section>
+
+<section class="entry">
+  <div class="entry-header">
+    <div><span class="entry-title">定性用户研究员</span><span class="entry-org">捷孚凯 GfK</span></div>
+    <div class="entry-date">2025.02 – 2025.06</div>
+  </div>
+  <ul>
+    <li><strong>用户细分与洞察：</strong>主导 TCL 墨水屏产品体验反馈测试 + 新品概念测试项目，通过收集留置日记 + 执行 20 组入户深访，提炼细分 4 大潜在需求人群，描绘人群画像，深入分析核心人群痛点、消费动机和潜在使用场景，基于"人货场"框架，精准提出产品优化建议和后续新品宣发建议并获客户采纳。</li>
+    <li><strong>海外广告营销效果评估：</strong>负责某手机品牌印度市场新品上市后的广告效果复盘，运用 AB 测试 + 焦点小组方法，梳理消费者的消费习惯与广告认知度，洞察 KV/TVC 用户偏好，系统评估广告传播效果，提出广告优化建议，为后续市场投放与品牌传播策略提供决策依据。</li>
+    <li><strong>跨国项目全流程主导：</strong>独立负责 5+ 海外定性研究项目，覆盖需求对接、方案设计、执行与洞察输出的全流程工作；在印度、德国、新加坡组织 10+ 场焦点小组，涵盖手机、平板、扫地机、投影仪等智能硬件品类，高效提炼用户行为特征与产品诉求，显著提升调研效率与成果落地度。</li>
+  </ul>
+</section>
+
+<section class="entry">
+  <div class="entry-header">
+    <div><span class="entry-title">定量市场研究员</span><span class="entry-org">央视市场研究 CTR</span></div>
+    <div class="entry-date">2024.10 – 2025.01</div>
+  </div>
+  <ul>
+    <li><strong>竞品分析与策略提案：</strong>针对某碳酸饮料品牌在市场萎缩情况下表现不及对手的业务痛点，主导设计分层抽样定量问卷（计划投放 400 份），从消费者购买场景、品牌态度与 SKU 风味偏好三方面切入，构建 Trigger & Barrier 分析框架，提出后续研究与投放方案，并获客户采纳。</li>
+    <li><strong>市场分析与新品设计：</strong>针对纸巾品牌增长放缓问题，结合桌面研究与数据库分析拆解品类细分赛道，锁定蓝海赛道；系统梳理在售 SKU，整理畅销组合并提出新品品类方向与包装策略，推动品牌渗透率提升 10%。</li>
+  </ul>
+</section>
+
+<!-- ============== 教育背景 ============== -->
+<h2 class="section-title">教育背景</h2>
+
+<section class="entry">
+  <div class="entry-header">
+    <div><span class="entry-title">香港大学</span><span class="entry-org">市场营销 · 硕士</span></div>
+    <div class="entry-date">2025.09 – 2026.07</div>
+  </div>
+  <ul>
+    <li><strong>相关课程：</strong>消费者洞察（A-）、广告与 IMC（B+）、品牌营销（B+）</li>
+  </ul>
+</section>
+
+<section class="entry">
+  <div class="entry-header">
+    <div><span class="entry-title">南京大学</span><span class="entry-org">国际经济与贸易 · 本科</span></div>
+    <div class="entry-date">2021.09 – 2025.07</div>
+  </div>
+  <ul>
+    <li><strong>相关课程：</strong>市场营销（91）、新媒体下的危机公关（96）、人类行为中的经济学、Python 数据分析（90）</li>
+  </ul>
+</section>
+
+<!-- ============== 其他信息 ============== -->
+<h2 class="section-title">其他信息</h2>
+<div class="skills">
+  <p><strong>技能：</strong>Microsoft Office（Excel 高级函数功能、PowerPoint）；Python；SPSS</p>
+  <p><strong>语言：</strong>普通话（母语 - 普通话测试一级乙等）；英语（流利 - 雅思 7.5）；粤语（日常会话）</p>
+</div>
+
+<script>
+  function toggleEdit() {
+    const b = document.body;
+    const editing = b.isContentEditable;
+    b.contentEditable = editing ? "false" : "true";
+    b.classList.toggle("editing", !editing);
+  }
+</script>
+
+</body>
+</html>
